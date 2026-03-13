@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fruit and Vegetable Calorie Counter</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Calorie Counter</h1>
+
+<label for="food">Select a Fruit or Vegetable:</label>
+
+<select id="food" onchange="changeBackground()">
+
+<option value="apple">Apple</option>
+<option value="mango">Mango</option>
+<option value="pineapple">Pineapple</option>
+<option value="kiwi">Kiwi</option>
+<option value="custardapple">Custard Apple</option>
+<option value="jackfruit">Jackfruit</option>
+<option value="lichi">Lichi</option>
+<option value="dragonfruit">Dragonfruit</option>
+<option value="passionfruit">Passionfruit</option>
+<option value="blueberry">Blueberry</option>
+<option value="carrot">Carrot</option>
+<option value="spinach">Spinach</option>
+<option value="tomato">Tomato</option>
+<option value="potato">Potato</option>
+<option value="broccoli">Broccoli</option>
+<option value="brinjal">Brinjal</option>
+<option value="ladyfinger">Ladyfinger</option>
+<option value="bittergourd">Bittergourd</option>
+<option value="bootlegourd">Bottle Gourd</option>
+<option value="cauliflower">Cauliflower</option>
+<option value="cabbage">Cabbage</option>
+
+</select>
+
+<label for="quantity">Enter Quantity (grams):</label>
+
+<input type="number" id="quantity" min="1" placeholder="e.g. 150">
+
+<button onclick="calculateCalories()">Calculate</button>
+
+<div class="result" id="result">Total Calories: 0 kcal</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
